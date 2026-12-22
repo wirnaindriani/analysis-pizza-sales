@@ -56,4 +56,4 @@ Detail Analisis & Rekomendasi
 
 File dalam Repositori
 
-• projek_portfolio.sql: Kumpulan kueri MySQL 8 beserta komentar analisis untuk kelima studi kasus di atas.
+• pizza_sales.sql: Kumpulan kueri MySQL 8 beserta komentar analisis untuk kelima studi kasus di atas.
