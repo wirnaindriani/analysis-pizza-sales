@@ -1,4 +1,6 @@
-Analisis Penjualan Pizza (MySQL 8)
+Analisis Penjualan Pizza (MySQL 8 & Power BI)
+![Dashboard Analisis Penjualan Pizza](dashboard_pizza.png)
+
 
 Repositori ini berisi eksplorasi data transaksi penjualan selama satu tahun menggunakan dataset Pizza Place Sales dari Maven Analytics. Fokus utama analisis ini adalah menjawab lima pertanyaan operasional seputar evaluasi menu, perencanaan stok bulanan, varian ukuran, serta penjadwalan staf.
 
@@ -34,7 +36,7 @@ Detail Analisis & Rekomendasi
 3. Kontribusi Penjualan Berdasarkan Ukuran Pizza
 
 • Latar Belakang: Melihat ukuran pizza yang paling diminati pelanggan serta peluang ekspansi varian ukuran.
-• Hasil Analisis: Ukuran L menjadi penyumbang pendapatan terbesar (18.956 unit; $375.318,70), sedangkan XL ($14.076) dan XXL ($1.007) berada di posisi terbawah. Namun, ukuran L tersedia di seluruh 32 jenis pizza, sementara XL dan XXL masing-masing hanya ada di 1 jenis menu—jadi rendahnya angka penjualan tersebut lebih dipengaruhi keterbatasan pilihan.
+• Hasil Analisis: Ukuran L menjadi penyumbang pendapatan terbesar (18.956 unit; $375.318,70), sedangkan XL ($14.076) dan XXL ($1.007) berada di posisi terbawah. Namun, ukuran L tersedia di seluruh 31 jenis pizza, sementara XL dan XXL masing-masing hanya ada di 1 jenis menu—jadi rendahnya angka penjualan tersebut lebih dipengaruhi keterbatasan pilihan.
 • Saran Tindakan: Uji coba penambahan varian ukuran XL pada 2–3 menu pizza terlaris selama 1 bulan. Keberhasilan uji coba dapat diukur jika ukuran XL terjual minimal 25 unit per menu dan total pendapatan keseluruhan dari menu tersebut ikut meningkat.
 
 4. Analisis Jam Ramai untuk Penjadwalan Staf & Promo
