@@ -53,7 +53,3 @@ Detail Analisis & Rekomendasi
 • Latar Belakang: Memetakan menu inti yang wajib dijaga ketersediaan stoknya dan menu yang perlu dievaluasi.
 • Hasil Analisis: Sebanyak 22 dari 32 jenis pizza (~69%) berkontribusi terhadap 80% total pendapatan, dipimpin oleh The Thai Chicken Pizza ($43.434 atau 5,3% dari total omzet).
 • Saran Tindakan: Prioritaskan ketersediaan bahan baku untuk 22 menu utama agar tidak terjadi stockout. Sementara itu, jalankan promosi terarah untuk 10 menu terbawah selama 1 bulan; menu dengan pendapatan terendah yang gagal tumbuh minimal 10% dapat dievaluasi untuk dihapus.
-
-File dalam Repositori
-
-• pizza_sales.sql: Kumpulan kueri MySQL 8 beserta komentar analisis untuk kelima studi kasus di atas.
