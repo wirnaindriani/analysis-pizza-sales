@@ -8,22 +8,22 @@ Proyek ini menganalisis transaksi satu tahun penuh dari dataset **Pizza Place Sa
 
 | Total omzet | Total pesanan | Jumlah menu | Periode data |
 |---|---|---|---|
-| $ | [isi] | 32 | [isi, mis. Januari - Desember 2015] |
+| $817.86K | 21.350 | 32 | Januari - Desember 2015 |
 
 ## Isi Repositori
 
 | File | Keterangan |
 |---|---|
+| `pizza_sales_dataset.zip` | Dataset pizza sales (4 file csv) |
 | `pizza_sales.sql` | Semua kueri analisis (MySQL 8) |
 | `dashboard.pbix` | Dashboard Power BI |
 | `dashboard_pizza.png` | Tangkapan layar dashboard |
 
 ## Cara Menjalankan
-
-1. Unduh dataset **Pizza Place Sales** dari Maven Analytics Data Playground: [isi link dataset].
-2. Buat database baru di MySQL 8, lalu impor keempat file CSV (`orders`, `order_details`, `pizzas`, `pizza_types`) ke tabel dengan nama yang sama.
-3. Jalankan `pizza_sales.sql`. Tiap analisis dipisah dengan komentar, jadi bisa dijalankan satu per satu. [Sesuaikan kalau urutannya berbeda.]
-4. Buka `dashboard.pbix` dengan Power BI Desktop (versi [isi]). Kalau sumber datanya minta diarahkan ulang, pilih server dan database MySQL yang tadi dibuat.
+- Dataset sudah tersedia di folder data/ (orders.csv, order_details.csv, pizzas.csv, pizza_types.csv). 
+- Buat database baru di MySQL 8, lalu impor keempat file CSV dari folder data/ ke tabel dengan nama yang sama (orders, order_details, pizzas, pizza_types).
+- Jalankan pizza_sales.sql.
+- Buka dashboard.pbix dengan Power BI Desktop. 
 
 ## Alat yang Dipakai
 
