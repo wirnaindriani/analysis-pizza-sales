@@ -20,7 +20,7 @@ Proyek ini menganalisis transaksi satu tahun penuh dari dataset **Pizza Place Sa
 | `dashboard_pizza.png` | Tangkapan layar dashboard |
 
 ## Cara Menjalankan
-- Dataset sudah tersedia di folder data/ (orders.csv, order_details.csv, pizzas.csv, pizza_types.csv). 
+- Dataset sudah tersedia di pizza_sales_dataset.zip (orders.csv, order_details.csv, pizzas.csv, pizza_types.csv). 
 - Buat database baru di MySQL 8, lalu impor keempat file CSV dari folder data/ ke tabel dengan nama yang sama (orders, order_details, pizzas, pizza_types).
 - Jalankan pizza_sales.sql.
 - Buka dashboard.pbix dengan Power BI Desktop. 
